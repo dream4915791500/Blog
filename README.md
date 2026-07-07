@@ -1,6 +1,6 @@
 # TraderFriend: Decentralized Sports Trading Built for Traders, Supporters, and the TAO Ecosystem
 
-![TraderFriend decentralized sports trading platform](images/traderfriend-decentralized-sports-trading.png)
+![TraderFriend decentralized sports trading platform — from complexity to clarity with TAO and Bittensor](images/traderfriend-decentralized-sports-trading.png)
 
 Sports trading is entering a new era.
 
